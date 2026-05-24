@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+    {% block content %}
+
+
+    <h1>Hello OWNER, {{ user.username }}</h1>
+    <hr>
+
+    {% for post in posts %}
+        <p><b>{{ post.author.username }}: {{ post.body }}</b></p>
+    {% endfor %}
+{% endblock %}

@@ -1,1 +1,11 @@
-Створити віртуальне середовище 
+1. Створити віртуальне середовище python3n venv venv
+2. Активувати пункт 1 source venv/bin/activate
+3. GITgit init
+4. pip install flask
+5. pip freeze requirements.txt
+6. export FLASK APPmain.py
+7. автоматичне оновлення export FLASK_DEBUG-I
+8. pip install python-dotenv
+9. pip install flask-wtf
+10. робота з флеш
+11. pip install flask-sqlalchemy
