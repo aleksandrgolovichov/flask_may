@@ -1,11 +1,14 @@
-1. Створити віртуальне середовище python3n venv venv
-2. Активувати пункт 1 source venv/bin/activate
-3. GITgit init
+(Установил венв, активировал эго,после чего подключил гит для файла и установил фласк а после рекваерменс,создал репозиторий в гит и отправил на удаленный репозиторий)
+
+1. Створити віртуальне середовище python3 -m venv venv
+2. Активувати пункт 1 source source venv/bin/activate
+3. git init
 4. pip install flask
-5. pip freeze requirements.txt
+5. pip freeze > requirements.txt
 6. export FLASK APPmain.py
 7. автоматичне оновлення export FLASK_DEBUG-I
 8. pip install python-dotenv
 9. pip install flask-wtf
 10. робота з флеш
 11. pip install flask-sqlalchemy
+12. from werkzeug.security import generate_password_hash
